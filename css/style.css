@@ -772,7 +772,7 @@ form {
 @media screen and (min-width: 768px) {
   .hero img {
     width: 100%;
-    max-height: 32rem;
+    height: 32rem;
     -o-object-fit: cover;
        object-fit: cover;
     -o-object-position: center;
@@ -787,10 +787,11 @@ form {
   .video-background {
     height: 70vh;
   }
-}
-.dive-sites img {
+	.dive-sites img {
     display: none;
   }
+}
+
 @media screen and (min-width: 1440px) {
   .nav {
     max-width: 80rem;
