@@ -788,6 +788,9 @@ form {
     height: 70vh;
   }
 }
+.dive-sites img {
+    display: none;
+  }
 @media screen and (min-width: 1440px) {
   .nav {
     max-width: 80rem;
@@ -903,6 +906,7 @@ form {
     margin: 1rem auto;
     text-align: left;
   }
+	
   /* Footer */
   .container-noflex {
     max-width: 75rem;
