@@ -769,10 +769,17 @@ form {
     margin: 0 auto;
   }
 }
+@media screen and (width < 1440px) {
+  .dive-sites img {
+    display: none;
+  }
+}
+
 @media screen and (min-width: 768px) {
   .hero img {
     width: 100%;
     height: 32rem;
+    max-height: none;
     -o-object-fit: cover;
        object-fit: cover;
     -o-object-position: center;
@@ -787,12 +794,12 @@ form {
   .video-background {
     height: 70vh;
   }
-	.dive-sites img {
-    display: none;
-  }
 }
 
 @media screen and (min-width: 1440px) {
+  .hero img {
+    height: 70svh;
+  }
   .nav {
     max-width: 80rem;
     margin: auto;
