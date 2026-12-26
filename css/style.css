@@ -263,7 +263,7 @@ input[type=text] {
 /* Wreck Info Section */
 .image-diver {
   width: 100%;
-  height: 390px;
+  height: 70svh;
   -o-object-fit: cover;
      object-fit: cover;
   background-image: url("../images/background_3section_main.jpg");
@@ -323,6 +323,7 @@ input[type=text] {
 
 .dive-sites img {
   width: 100%;
+  display: block;
   -o-object-fit: fill;
      object-fit: fill;
 }
